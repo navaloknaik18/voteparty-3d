@@ -1,0 +1,3 @@
+import {Canvas} from '@react-three/fiber';
+import {Float,Icosahedron,MeshDistortMaterial,Sparkles} from '@react-three/drei';
+export default function Orb(){return <div className="orb"><Canvas camera={{position:[0,0,4.8]}} dpr={[1,1.5]}><ambientLight intensity={1.6}/><pointLight position={[3,2,4]} intensity={30} color="#ee91ff"/><pointLight position={[-3,-2,2]} intensity={22} color="#6c7bff"/><Float speed={1.7} rotationIntensity={.45} floatIntensity={.65}><Icosahedron args={[1.45,7]}><MeshDistortMaterial color="#8b62db" emissive="#382169" emissiveIntensity={1.4} metalness={.74} roughness={.16} distort={.32} speed={1.5}/></Icosahedron></Float><Sparkles count={90} scale={5.3} size={2.1} speed={.32} color="#d5bdff"/></Canvas><div className="orb-glow"/></div>}
